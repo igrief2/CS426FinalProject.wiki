@@ -3,4 +3,4 @@ Welcome to the Gun Jumpers wiki! This project is made by: Isaiah Grief, Mark Dab
 **Table of Contents**  
 [Home](https://github.com/igrief2/CS426FinalProject/wiki)  
 [Design and Timeline](https://github.com/igrief2/CS426FinalProject/wiki/Design-and-Timeline)   
-[Resources]()  
+[Resources](https://github.com/igrief2/CS426FinalProject/wiki/Resources)  
